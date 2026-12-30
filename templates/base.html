@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StudentHub</title>
@@ -16,5 +17,6 @@
     <main>
         {% block content %}{% endblock %}
     </main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
 </body>
 </html>
